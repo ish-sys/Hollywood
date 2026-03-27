@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hollywood</title>
+  <!-- Favicon -->
+   <link rel="icon" type="img/jpg" href="https://tse1.mm.bing.net/th/id/OIP.sySQQ1R6Paqhdfrnwz1u_QHaFT?rs=1&pid=ImgDetMain&o=7&rm=3">
+  <!-- Fontawesome -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- MDB -->
+   <link
+  href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.3.0/mdb.min.css"
+  rel="stylesheet"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.3.0/mdb.umd.min.js"></script>
+  <!-- Bs -->
+   <!-- Css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- js -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<style>
+  .carousel-caption,.carousel-indicators{
+    background-color: rgba(92, 72, 13, 0.8) !important
+  }
+  .imgtime {
+  height: 200px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.imgtime:hover {
+  transform: scale(1.05);
+}
+#Genres,#Rated,#Actors{
+  scroll-margin-top: 50px;
+}
+</style>
+</head>
+<body>
+  <div id="Home"></div>
+  <!-- Navbar -->
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark ps-5 sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light" href="#">      
+      <img src="https://tse1.mm.bing.net/th/id/OIP.sySQQ1R6Paqhdfrnwz1u_QHaFT?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+      Hollywood
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto me-5 pe-3">
+        <a class="nav-link active text-light" aria-current="page" href="#Home">Home</a>
+        <a class="nav-link text-light" href="#Genres">Genres</a>
+        <a class="nav-link text-light" href="#Rated">Highest Rated</a>
+        <a class="nav-link text-light" href="#Actors">Actors</a>
+      </div>
+    </div>
+  </div>
+</nav>
+   <!-- banner -->
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-indicators bg-dark">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img  height="600px" src="https://m.media-amazon.com/images/M/MV5BNjkyYWI5ZTktMzU4MS00Mjg2LTk0NGYtNWQ0YTI0ZWJkZGM4XkEyXkFqcGc@._V1_.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block mt-5 bg-dark">
+        <h5 class="fs-2 fw-bold">First Hollywood Film</h5>
+        <p>In Old California is a 17-minute silent western film depicting colonial-era Spanish California, directed by David Wark Griffith.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img height="600px" src="https://c8.alamy.com/comp/EEW0FG/don-juan-movie-poster-EEW0FG.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block bg-dark">
+        <h5 class="fs-2 fw-bold">First feature film to incorporate sound</h5>
+        <p>Don Juan is the first feature-length film to utilize the Vitaphone sound-on-disc sound system with a synchronized musical score and sound effects</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img height="600px" src="https://c8.alamy.com/comp/E5N1J7/lights-of-new-york-1928-E5N1J7.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block bg-dark">
+        <h5 class="fs-2 fw-bold">The first feature-length film with speech</h5>
+        <p>The first feature-length film with sound throughout (commonly referred to as all-talking) was Lights of New York</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img height="600px" src="https://c8.alamy.com/comp/P455BH/original-film-title-becky-sharp-english-title-becky-sharp-film-director-rouben-mamoulian-year-1935-credit-pioneer-pictures-album-P455BH.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block bg-dark">
+        <h5 class="fs-2 fw-bold">First ever colour hollywood movie</h5>
+        <p>Becky Sharp(1935) is recognized as the first ever colour hollywood movie</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    <!-- Genres -->
+     <h2 class="container-fluid bg-dark text-light text-center p-3 mb-0 mt-2" id="Genres">Genres <hr></h2>
+     <div class="container-fluid text-center bg-dark">
+  <div class="row">
+    <div class="col-md-4 mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://th.bing.com/th/id/OIP.UGKRHLKQn3sYpvuWW-o7BgHaDa" alt="">
+    <div class="card-body text-center">
+      <h5>Action</h5>
+    </div>
+  </div>
+</div>
+    <div class="col-md-4 mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://th.bing.com/th/id/OIP.jngkH8QGniqUdAO9yCrb5QHaEK" alt="">
+    <div class="card-body text-center">
+      <h5>Romance</h5>
+    </div>
+  </div>
+</div>
+    <div class="col-md-4 mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://i.ytimg.com/vi/-IcOcraOX1I/hqdefault.jpg" alt="">
+    <div class="card-body text-center">
+      <h5>Drama</h5>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+    <!-- Highest rated films -->
+    <h2 class="container-fluid bg-dark text-light text-center p-3 mb-0 mt-2" id="Rated">Highest Rated Films <hr></h2>
+     <div class="container-fluid text-center bg-dark">
+  <div class="row">
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_FMjpg_UX1200_.jpg">
+    <div class="card-body text-center">
+      <h6>The Shawshank Redemption</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>The Godfather</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>The Dark Knight</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>The Lord of the Rings: The Return of the King</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>Schindler's List</h6>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+     <!-- Famous actors -->
+    <h2 class="container-fluid bg-dark text-light text-center p-3 mt-2 mb-0" id="Actors">Famous Actors <hr></h2>
+     <div class="container-fluid text-center bg-dark p-3">
+  <div class="row">
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMjI0MTg3MzI0M15BMl5BanBnXkFtZTcwMzQyODU2Mw@@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>Leonardo DiCaprio</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMTc1NjMzMjY3NF5BMl5BanBnXkFtZTcwMzkxNjQzMg@@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>Sean Penn</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMjE4NDM4ODc2OV5BMl5BanBnXkFtZTcwNzA5NjQ5MQ@@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>Ed Harris</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMjA1MjE2MTQ2MV5BMl5BanBnXkFtZTcwMjE5MDY0Nw@@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>Brad Pitt</h6>
+    </div>
+  </div>
+</div>
+    <div class="col mb-4">
+  <div class="card bg-dark text-light h-100">
+    <img class="imgtime" src="https://m.media-amazon.com/images/M/MV5BMmU1YWU1NmMtMjAyMi00MjFiLWFmZmUtOTc1ZjI5ODkxYmQyXkEyXkFqcGc@._V1_.jpg">
+    <div class="card-body text-center">
+      <h6>Tom Cruise</h6>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+      <!-- Footer -->
+       <footer class="bg-dark text-center mt-2">
+  <!-- Grid container -->
+  <div class="container p-4 pb-0">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a
+      data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #3b5998;"
+        href="#Home"
+        role="button"
+        ><i class="fab fa-facebook-f"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #55acee;"
+        href="#Home"
+        role="button"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #dd4b39;"
+        href="#Home"
+        role="button"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #ac2bac;"
+        href="#Home"
+        role="button"
+        ><i class="fab fa-instagram"></i
+      ></a>
+    </section>
+  </div>
+
+  <!-- Copyright -->
+  <div class="text-center p-3 text-white" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-white" href="#Home">Hollywood.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+</body>
+</html>
